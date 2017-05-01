@@ -1,9 +1,11 @@
 # ESIEve Object
 
 `ESIEve` is the main object use to interact with ESI. All request setup is done with this object and all request paths are child parameter objects.
+
 `ESIEve` has no public constructor, so the sub-objects `Public` and `Authenticated` are used to build the entire object.
 
 `Public` has access to all paths that do not require authentication to query.
+
 `Authenticated` has access to all paths requiring character authentication, including all paths in `Public`.
 
 ---
