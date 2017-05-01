@@ -11,7 +11,7 @@ Include the ***ESISharp*** namespace and create one of the following objects:
 
 * `ESIEve.Pulic()`
 * <code>ESIEve.Authenticated( ***ClientID***, ***SecretKey*** )</code>
-	* ***ClientID*** is <span style='color:red;'>required</span> for authenticated access.
+	* ***ClientID*** is *<span style='color:red;'>required</span>* for authenticated access.
 	* ***SecretKey*** is optional, but will grant you a refresh token for future access.
 
 > **Note:** `ESIEve.Authenticated()` has access to both Public and Authenticated paths, 
