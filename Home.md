@@ -22,12 +22,14 @@ Executing requests return the **EsiResponse** object.
 
 ### Request Examples
 
-|||
-|-|-|
-| `ESIEve.Alliance.GetAll().Execute()` | Synchronous Request, returns **EsiResponse** |
-| `ESIEve.Alliance.GetAll().ExecuteAsync()` | Asynchronous Request, returns **Task&lt;EsiResponse&gt;** |
-| `ESIEve.Alliance.GetAll().Route("v1").Execute()` | Request a specific route/version |
-| `ESIEve.Alliance.GetAll().DataSource(DataSource.Singularity).Execute()` | Request a specific DataSource (Server) |
+* `ESIEve.Alliance.GetAll().Execute()`
+	* Synchronous Request, returns **EsiResponse**
+* `ESIEve.Alliance.GetAll().ExecuteAsync()`
+	* Asynchronous Request, returns **Task&lt;EsiResponse&gt;**
+* `ESIEve.Alliance.GetAll().Route("v1").Execute()`
+	* Request a specific route/version
+* `ESIEve.Alliance.GetAll().DataSource(DataSource.Singularity).Execute()`
+	* Request a specific DataSource (Server)
 
 > **Note:** Route and DataSource specifications can be used together and in any order.
 
