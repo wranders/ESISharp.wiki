@@ -54,11 +54,3 @@ Executing requests return the **EsiResponse** object.
 ## Requirements
 
 * Json.NET
-
-## Credits
-
-EVE Online © 2017 [CCP hf.](https://www.ccpgames.com/)
-
-## Contributors
-
-[Mr. Nukealizer](https://github.com/MrNukealizer)
