@@ -14,8 +14,8 @@
 
 ### Authenticated
 * Input
-	* `ClientID`
-	* `SecretKey` (Optional)
+	* `String` ClientID
+	* `String` SecretKey (Optional)
 * Output
 	* `ESIEve.Authenticated`
 * Parameters
